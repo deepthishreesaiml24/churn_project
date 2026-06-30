@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+data/customer_churn.csv
+model/churn_model.pkl
+model/metadata.json
+.DS_Store
